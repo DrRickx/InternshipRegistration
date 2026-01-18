@@ -1,0 +1,110 @@
+/* 1. Imports */
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+@import "tailwindcss" layer(base);
+
+/* 2. Theme Configuration */
+@theme {
+  /* Custom fonts - Plus Jakarta Sans for UI, Poppins for Headings */
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-heading: "Poppins", sans-serif;
+
+  /* Brand Colors */
+  --color-regBlue: #1e3a8a; /* Deep Navy Blue */
+  --color-regBlueLight: #3b82f6; /* Action Blue */
+  --color-goldPrimary: #d4af37; /* Metallic Gold */
+  --color-goldSoft: #f5e6be; /* Soft Gold Accent */
+  --color-goldDark: #b8860b; /* Deep Gold for hover */
+
+  /* Neutral Palette */
+  --color-regWhite: #ffffff;
+  --color-regBg: #f8fafc;
+  --color-regBorder: #e2e8f0;
+}
+
+/* 3. Base Styles for Inputs & Form Elements */
+@layer base {
+  input[type="text"],
+  input[type="email"],
+  input[type="password"],
+  input[type="number"],
+  select {
+    @apply w-full h-12 px-4 rounded-lg border-2 transition-all duration-200 outline-none font-sans;
+    @apply border-regBorder bg-regWhite text-regBlue;
+    @apply placeholder:text-slate-400;
+  }
+
+  /* Interaction States */
+  input:hover:not(:disabled) {
+    @apply border-goldSoft;
+  }
+
+  input:focus {
+    @apply border-goldPrimary ring-4 ring-goldSoft/30;
+  }
+
+  /* Disabled State */
+  input:disabled {
+    @apply bg-slate-50 text-slate-400 cursor-not-allowed border-slate-100;
+  }
+
+  /* Attendance Scanner specific styling */
+  .scanner-input {
+    @apply text-center font-mono tracking-widest text-lg border-dashed border-goldPrimary bg-goldSoft/10;
+  }
+}
+
+/* 4. Custom Utilities */
+@layer utilities {
+  /* Typography */
+  .font-poppins {
+    font-family: "Poppins", sans-serif;
+  }
+
+  /* Premium Card for Registration Forms */
+  .reg-card {
+    @apply bg-regWhite rounded-2xl shadow-xl border-t-4 border-goldPrimary p-8;
+  }
+
+  /* Primary Action Button */
+  .btn-attendance {
+    @apply h-12 px-8 rounded-lg font-semibold transition-all duration-300 flex items-center justify-center gap-2;
+    @apply bg-regBlue text-regWhite hover:bg-goldPrimary hover:shadow-lg hover:shadow-goldSoft/50 active:scale-95;
+  }
+
+  /* Status Badges for Attendance Lists */
+  .status-badge {
+    @apply px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider border;
+  }
+
+  .status-present {
+    @apply bg-emerald-50 text-emerald-600 border-emerald-200;
+  }
+
+  .status-late {
+    @apply bg-goldSoft/30 text-goldDark border-goldPrimary/30;
+  }
+
+  /* Custom Scrollbar Utility */
+  .custom-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-goldPrimary) transparent;
+  }
+
+  .custom-scroll::-webkit-scrollbar {
+    width: 5px;
+  }
+
+  .custom-scroll::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .custom-scroll::-webkit-scrollbar-thumb {
+    @apply bg-goldPrimary/40 rounded-full transition-colors;
+  }
+
+  .custom-scroll::-webkit-scrollbar-thumb:hover {
+    @apply bg-goldPrimary;
+  }
+}
