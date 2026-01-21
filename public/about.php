@@ -47,10 +47,14 @@
 
         <!-- 1. Center Brand Identity -->
         <section class="text-center mb-20 reveal">
-            <div
-                class="inline-flex items-center justify-center w-24 h-24 bg-white border-4 border-goldPrimary rounded-[2.5rem] shadow-xl mb-8 relative group transition-all duration-500 hover:rounded-2xl">
+            <div class="mb-4">
                 <!-- Placeholder Logo -->
-                <span class="font-heading font-black text-3xl text-regBlue">IO</span>
+                <div class="mx-auto flex items-center justify-center gap-x-4">
+                    <img src="./assets/img/logo/CAST-INTERNSHIP-ORG-LOGO.png" alt="Cast Internship Logo"
+                        class="w-36 h-36 object-contain rounded-full border-4 border-goldPrimary p-2 bg-white shadow-lg">
+                    <img src="./assets/img/logo/CAST-LOGO.jpg" alt="Cast Internship Logo"
+                        class="w-36 h-36 object-contain rounded-full border-4 border-goldPrimary p-2 bg-white shadow-lg">
+                </div>
                 <div
                     class="absolute -inset-1 border border-goldSoft rounded-[2.5rem] group-hover:rounded-2xl transition-all opacity-50">
                 </div>
@@ -60,7 +64,8 @@
             </h2>
             <p class="max-w-xl mx-auto text-slate-500 leading-relaxed">
                 A purpose-built digital infrastructure designed to formalize time-tracking, student registration, and
-                administrative reporting within a single, high-fidelity portal.
+                administrative reporting within a single, high-fidelity portal. Built for CAST Internship Organization
+                and for its Interns under the College of Arts, Sciences, and Technologies(CAST).
             </p>
         </section>
 
@@ -173,7 +178,7 @@
 
         <!-- 4. Footer Attribution -->
         <div class="flex items-center justify-end text-right gap-6 mt-8 delay-3 reveal">
-            <a href="https://github.com/yourusername" target="_blank" class="flex items-center gap-2 group">
+            <a href="https://github.com/DrRickx" target="_blank" class="flex items-center gap-2 group">
                 <div class="p-2 rounded-lg bg-slate-50 group-hover:bg-regBlue transition-colors">
                     <svg class="w-4 h-4 text-slate-400 group-hover:text-white transition-colors" fill="currentColor"
                         viewBox="0 0 24 24">
@@ -182,10 +187,10 @@
                     </svg>
                 </div>
                 <div class="flex flex-col">
-                    <span class="text-[9px] font-black uppercase text-slate-400 tracking-widest leading-none">System
-                        Architect</span>
                     <span
-                        class="text-xs font-bold text-regBlue group-hover:text-goldDark transition-colors">@yourusername</span>
+                        class="text-[9px] font-black uppercase text-slate-400 tracking-widest leading-none">Developer</span>
+                    <span
+                        class="text-xs font-bold text-regBlue group-hover:text-goldDark transition-colors">@DrRickx</span>
                 </div>
             </a>
         </div>
