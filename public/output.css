@@ -452,6 +452,10 @@
       width: calc(var(--spacing) * 5);
       height: calc(var(--spacing) * 5);
     }
+    .size-12 {
+      width: calc(var(--spacing) * 12);
+      height: calc(var(--spacing) * 12);
+    }
     .size-auto {
       width: auto;
       height: auto;
@@ -1350,6 +1354,9 @@
     }
     .opacity-0 {
       opacity: 0%;
+    }
+    .opacity-20 {
+      opacity: 20%;
     }
     .opacity-50 {
       opacity: 50%;
